@@ -1,8 +1,9 @@
 # Project policy
 
 Project release profile: release-managed
+Commit policy: auto
 
-GitHub Pages publishes `main:/docs` through Jekyll. Use a development branch for public changes. Keep local artifacts under ignored `output/`. Commits, pushes, merges, remote repository creation and publication require the user's explicit approval for this scope.
+GitHub Pages publishes `main:/docs` through Jekyll. Keep local artifacts under ignored `output/`. Remote repository creation and publication require the user's explicit approval for this scope.
 
 For analytics, retain the existing shared PostHog project's cookieless server hashing and explicit event/property allowlists. Keep this site's country lookup independent of TOEFL Speaking and tablega.me application releases.
 
