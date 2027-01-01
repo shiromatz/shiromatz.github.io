@@ -8,7 +8,7 @@ description: Articles and notes by Shiro Matsumoto on hiking, software projects,
 <header class="pagelead reveal">
   <p class="hero__eyebrow">Writing / Notes</p>
   <h1 class="hero__name">Writing</h1>
-  <p class="hero__intro">Recent Japanese posts on hiking, software projects, and learning, followed by English articles on data science and machine learning.</p>
+  <p class="hero__intro">Recent Japanese posts on hiking, software projects, and learning, with English versions where available, followed by English articles on data science and machine learning.</p>
 </header>
 
 <section class="section article-group reveal" aria-labelledby="writing-note" lang="ja">
@@ -17,6 +17,19 @@ description: Articles and notes by Shiro Matsumoto on hiking, software projects,
     <a class="source-link" href="https://note.com/shiro_ma" data-analytics-link="note-profile" target="_blank" rel="noopener">著者ページ</a>
   </div>
   <div class="article-grid">
+    <article class="article-card">
+      <div class="article-card__top">
+        <span class="article-card__source article-card__source--brand">note / Medium</span>
+        <span class="article-card__when"><time class="article-card__date" datetime="2026-12">2026-12</time><span class="lang-pill">JA-EN</span></span>
+      </div>
+      <h3>この通信、「耐量子暗号」？4つのマスで確かめるChrome拡張機能</h3>
+      <p>Chrome 拡張機能「PQC monitor」を作った背景と、表示中のページの TLS 接続をツールバーの4つのマスでどう読み取るかを紹介します。</p>
+      <nav class="article-card__parts" aria-label="PQC monitor の紹介記事">
+        <a class="source-link" href="https://note.com/shiro_ma/n/ncd1d342e65da" data-analytics-link="note-pqc-monitor" target="_blank" rel="noopener">日本語で読む（note）</a>
+        <a class="source-link" lang="en" href="https://shrmtmt.medium.com/i-built-a-chrome-extension-to-see-whether-a-page-uses-post-quantum-crypto-a67a0487c120" data-analytics-link="medium-pqc-monitor" target="_blank" rel="noopener">Read in English (Medium)</a>
+      </nav>
+    </article>
+
     <a class="article-card" href="https://note.com/shiro_ma/n/n6b1798018679" data-analytics-link="note-unit-converter" target="_blank" rel="noopener">
       <div class="article-card__top">
         <span class="article-card__source article-card__source--brand">note</span>

@@ -2,7 +2,7 @@
 layout: profile
 title: Projects | Shiro Matsumoto
 permalink: /projects/
-description: Public services, tools, and experiments by Shiro Matsumoto — web tools, an Android app, open datasets, and more.
+description: Public services, tools, and experiments by Shiro Matsumoto — web tools, a Chrome extension, an Android app, and open datasets.
 ---
 
 <header class="pagelead reveal">
@@ -13,6 +13,18 @@ description: Public services, tools, and experiments by Shiro Matsumoto — web 
 
 <section class="section reveal" aria-label="Projects">
   <div class="project-grid">
+    <a class="project-card" href="https://chromewebstore.google.com/detail/pqc-monitor/fimbdegjehkkgfhkmemnjhkmhofncbkp" data-analytics-link="pqc-monitor" target="_blank" rel="noopener">
+      <div class="project-card__meta">
+        <span class="project-card__kind">Chrome extension</span>
+        <span class="lang-pill">EN-JA</span>
+      </div>
+      <h2>PQC monitor</h2>
+      <div class="project-card__body">
+        <p>A desktop Chrome extension that shows whether the current page’s TLS connection uses post-quantum cryptography. Four toolbar indicators summarize what Chrome observed, and the popup explains each result.</p>
+        <p>表示中のページの TLS 接続に耐量子暗号が使われているかを確認できる、デスクトップ版 Chrome の拡張機能。Chrome が観測した結果をツールバーの4つのマスで示し、ポップアップでそれぞれの意味を説明します。</p>
+      </div>
+    </a>
+
     <a class="project-card" href="https://convert-unit.vercel.app/" data-analytics-link="unit-converter" target="_blank" rel="noopener">
       <div class="project-card__meta">
         <span class="project-card__kind">Web tool</span>
@@ -20,8 +32,8 @@ description: Public services, tools, and experiments by Shiro Matsumoto — web 
       </div>
       <h2>Unit Converter</h2>
       <div class="project-card__body">
-        <p>A free, ad-free unit converter for pace, fuel economy, feet-and-inches measurements, and fractional inches, with conversion history, saved unit pairs, and PWA installation.</p>
-        <p>ペース・燃費・フィート＋インチ・分数インチなどを変換できる、無料・広告なしの単位変換ツール。変換履歴、単位ペアの保存、PWAとしてのインストールに対応。</p>
+        <p>A free, ad-free tool for converting pace, fuel economy, feet and inches, fractional inches, and international shoe sizes. It also helps plan time-lapse shoots, keeps conversion history and saved unit pairs, and can be installed as a PWA.</p>
+        <p>ペース、燃費、フィートとインチの組み合わせ、分数インチ、各国の靴サイズを変換できる無料・広告なしのツール。タイムラプス撮影の計画にも使え、変換履歴、単位ペアの保存、PWA としてのインストールに対応します。</p>
       </div>
     </a>
 
@@ -68,8 +80,8 @@ description: Public services, tools, and experiments by Shiro Matsumoto — web 
       </div>
       <h2>LongIntervalCamera</h2>
       <div class="project-card__body">
-        <p>A personal Android app that turns a phone into a long-term interval still-image camera, saving JPEG captures and CSV logs by session.</p>
-        <p>Android 端末を長時間インターバル静止画カメラとして使う個人アプリ。セッションごとに JPEG 画像と CSV ログを保存。</p>
+        <p>An Android app for long-running interval photography that saves JPEGs and CSV logs by session. Lock exposure, focus, and white balance individually from a test shot, and choose a screen and power mode for long sessions.</p>
+        <p>長時間のインターバル撮影に使える Android アプリ。セッションごとに JPEG 画像と CSV ログを保存します。試し撮りの露出・ピント・ホワイトバランスを個別に固定でき、長時間撮影に合わせて画面と電力の設定を選べます。</p>
       </div>
     </a>
 
