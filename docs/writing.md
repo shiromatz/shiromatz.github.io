@@ -2,7 +2,7 @@
 layout: profile
 title: Writing | Shiro Matsumoto
 permalink: /writing/
-description: Articles and notes by Shiro Matsumoto on hiking, software projects, learning, and data science — in Japanese on note and English on Medium.
+description: Articles and notes by Shiro Matsumoto on hiking, software projects, learning, and data science — in Japanese on note and Zenn and in English on Medium.
 ---
 
 <header class="pagelead reveal">
@@ -19,13 +19,14 @@ description: Articles and notes by Shiro Matsumoto on hiking, software projects,
   <div class="article-grid">
     <article class="article-card">
       <div class="article-card__top">
-        <span class="article-card__source article-card__source--brand">note / Medium</span>
+        <span class="article-card__source article-card__source--brand">note / Zenn / Medium</span>
         <span class="article-card__when"><time class="article-card__date" datetime="2026-12">2026-12</time><span class="lang-pill">JA-EN</span></span>
       </div>
       <h3>この通信、「耐量子暗号」？4つのマスで確かめるChrome拡張機能</h3>
       <p>Chrome 拡張機能「PQC monitor」を作った背景と、表示中のページの TLS 接続をツールバーの4つのマスでどう読み取るかを紹介します。</p>
       <nav class="article-card__parts" aria-label="PQC monitor の紹介記事">
         <a class="source-link" href="https://note.com/shiro_ma/n/ncd1d342e65da" data-analytics-link="note-pqc-monitor" target="_blank" rel="noopener">日本語で読む（note）</a>
+        <a class="source-link" href="https://zenn.dev/shiromatz/articles/6f11ac2038e0b6" data-analytics-link="zenn-pqc-monitor" target="_blank" rel="noopener">実装の解説（Zenn）</a>
         <a class="source-link" lang="en" href="https://shrmtmt.medium.com/i-built-a-chrome-extension-to-see-whether-a-page-uses-post-quantum-crypto-a67a0487c120" data-analytics-link="medium-pqc-monitor" target="_blank" rel="noopener">Read in English (Medium)</a>
       </nav>
     </article>
