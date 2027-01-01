@@ -8,26 +8,25 @@ description: Articles and notes by Shiro Matsumoto on hiking, software projects,
 <header class="pagelead reveal">
   <p class="hero__eyebrow">Writing / Notes</p>
   <h1 class="hero__name">Writing</h1>
-  <p class="hero__intro">Recent Japanese posts on hiking, software projects, and learning, with English versions where available, followed by English articles on data science and machine learning.</p>
+  <p class="hero__intro">Recent Japanese posts on hiking, software projects, and learning, followed by English articles on software, data science, and machine learning.</p>
 </header>
 
 <section class="section article-group reveal" aria-labelledby="writing-note" lang="ja">
   <div class="content-group__head">
-    <h2 id="writing-note">note</h2>
-    <a class="source-link" href="https://note.com/shiro_ma" data-analytics-link="note-profile" target="_blank" rel="noopener">著者ページ</a>
+    <h2 id="writing-note">note / Zenn</h2>
+    <a class="source-link" href="https://note.com/shiro_ma" data-analytics-link="note-profile" target="_blank" rel="noopener">note の著者ページ</a>
   </div>
   <div class="article-grid">
     <article class="article-card">
       <div class="article-card__top">
-        <span class="article-card__source article-card__source--brand">note / Zenn / Medium</span>
-        <span class="article-card__when"><time class="article-card__date" datetime="2026-12">2026-12</time><span class="lang-pill">JA-EN</span></span>
+        <span class="article-card__source article-card__source--brand">note / Zenn</span>
+        <span class="article-card__when"><time class="article-card__date" datetime="2026-12">2026-12</time><span class="lang-pill">JA</span></span>
       </div>
       <h3>この通信、「耐量子暗号」？4つのマスで確かめるChrome拡張機能</h3>
       <p>Chrome 拡張機能「PQC monitor」を作った背景と、表示中のページの TLS 接続をツールバーの4つのマスでどう読み取るかを紹介します。</p>
       <nav class="article-card__parts" aria-label="PQC monitor の紹介記事">
-        <a class="source-link" href="https://note.com/shiro_ma/n/ncd1d342e65da" data-analytics-link="note-pqc-monitor" target="_blank" rel="noopener">日本語で読む（note）</a>
+        <a class="source-link" href="https://note.com/shiro_ma/n/ncd1d342e65da" data-analytics-link="note-pqc-monitor" target="_blank" rel="noopener">開発の背景と使い方（note）</a>
         <a class="source-link" href="https://zenn.dev/shiromatz/articles/6f11ac2038e0b6" data-analytics-link="zenn-pqc-monitor" target="_blank" rel="noopener">実装の解説（Zenn）</a>
-        <a class="source-link" lang="en" href="https://shrmtmt.medium.com/i-built-a-chrome-extension-to-see-whether-a-page-uses-post-quantum-crypto-a67a0487c120" data-analytics-link="medium-pqc-monitor" target="_blank" rel="noopener">Read in English (Medium)</a>
       </nav>
     </article>
 
@@ -161,6 +160,15 @@ description: Articles and notes by Shiro Matsumoto on hiking, software projects,
     <a class="source-link" href="https://medium.com/@shrmtmt" data-analytics-link="medium-profile" target="_blank" rel="noopener">Author page</a>
   </div>
   <div class="article-grid">
+    <a class="article-card" href="https://shrmtmt.medium.com/i-built-a-chrome-extension-to-see-whether-a-page-uses-post-quantum-crypto-a67a0487c120" data-analytics-link="medium-pqc-monitor" target="_blank" rel="noopener">
+      <div class="article-card__top">
+        <span class="article-card__source">Medium</span>
+        <span class="article-card__when"><time class="article-card__date" datetime="2026-12">2026-12</time><span class="lang-pill">EN</span></span>
+      </div>
+      <h3>I Built a Chrome Extension to See Whether a Page Uses Post-Quantum Crypto</h3>
+      <p>Why I built PQC monitor and how to read its four toolbar indicators for the current page’s TLS connection.</p>
+    </a>
+
     <a class="article-card" href="https://shrmtmt.medium.com/understanding-the-skewed-word-distribution-in-chatgpt-generated-texts-41b5959fd599" data-analytics-link="medium-skewed-words" target="_blank" rel="noopener">
       <div class="article-card__top">
         <span class="article-card__source">Medium</span>
