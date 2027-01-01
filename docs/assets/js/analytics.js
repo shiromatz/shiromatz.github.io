@@ -25,7 +25,7 @@
     "home": "navigation", "about": "navigation", "projects": "navigation", "writing": "navigation",
     "cv": "navigation", "privacy": "navigation",
     "toefl-speaking": "project", "pmp-explorer": "project", "tablegame": "project",
-    "interval-camera": "project", "weather-archive": "project", "unit-converter": "project",
+    "interval-camera": "project", "weather-archive": "project", "unit-converter": "project", "pqc-monitor": "project",
     "medium-skewed-words": "article", "medium-mc-dropout": "article", "medium-two-oods": "article",
     "medium-quantile-loss": "article", "medium-factor-analysis": "article", "medium-r-colab": "article",
     "medium-cyclic-encoding": "article", "medium-multicollinearity": "article", "medium-ant-problem": "article",
@@ -35,7 +35,7 @@
     "note-jmt-2025-part1": "article", "note-jmt-2025-part2": "article", "note-jmt-2025-part3": "article",
     "note-three-sisters": "article", "note-yellowstone-thorofare": "article",
     "note-teton-crest": "article", "note-tablegame": "article",
-    "note-unit-converter": "article",
+    "note-unit-converter": "article", "note-pqc-monitor": "article", "medium-pqc-monitor": "article",
     "github-profile": "contact", "linkedin-profile": "contact", "medium-profile": "contact",
     "note-profile": "contact", "yamareco-profile": "contact", "facebook-profile": "contact", "x-profile": "contact",
   });
